@@ -4,11 +4,10 @@ import TerrainCard from './components/TerrainCard';
 import BookingForm from './components/BookingForm';
 import Admin from './components/Admin';
 import IntroSection from './components/IntroSection';
-import WelcomeScreen from './components/WelcomeScreen'; // <--- 1. IMPORT DU NOUVEAU COMPOSANT
+import WelcomeScreen from './components/WelcomeScreen'; 
 import { TERRAINS_DATA } from './data/terrains';
 
-const App = () => {
-  // --- 2. NOUVEL ÉTAT POUR L'INTRO ---
+const App = () => { 
   const [showWelcome, setShowWelcome] = useState(true);
 
   const [selectedTerrain, setSelectedTerrain] = useState(null);
@@ -36,21 +35,14 @@ const App = () => {
     : TERRAINS_DATA.filter(t => t.type === activeFilter);
 
   return (
-    <div className="min-h-screen bg-slate-950">
-      
-      {/* --- 3. AFFICHAGE CONDITIONNEL --- */}
+    <div className="min-h-screen bg-slate-950"> 
       {showWelcome && (
         <WelcomeScreen onStart={() => setShowWelcome(false)} />
-      )}
-
-      {/* Le reste du site est caché derrière le WelcomeScreen au début, 
-          mais on le laisse rendu pour que ce soit fluide quand l'intro part */}
+      )} 
       
       <Navbar scrollToSection={scrollToSection} />
 
-      {/* Hero Section */}
-      <section id="accueil" className="relative min-h-screen flex items-center justify-center overflow-hidden">
-        {/* ... (Garde tout le code de ta section Hero identique à avant) ... */}
+      <section id="accueil" className="relative min-h-screen flex items-center justify-center overflow-hidden"> 
         <div className="absolute inset-0 bg-gradient-to-br from-emerald-900/20 via-slate-900 to-cyan-900/20"></div>
         <div className="absolute inset-0" style={{
           backgroundImage: 'radial-gradient(circle at 20% 50%, rgba(16, 185, 129, 0.1) 0%, transparent 50%), radial-gradient(circle at 80% 80%, rgba(6, 182, 212, 0.1) 0%, transparent 50%)'

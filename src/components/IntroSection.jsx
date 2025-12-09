@@ -2,9 +2,7 @@ import React from 'react';
 
 const IntroSection = () => {
   return (
-    <section className="relative py-24 bg-slate-950 overflow-hidden">
-      
-      {/* --- FOND DECORATIF (Lignes Tactiques) --- */}
+    <section className="relative py-24 bg-slate-950 overflow-hidden"> 
       <div className="absolute inset-0 opacity-10 pointer-events-none">
         <div className="absolute top-0 left-1/4 w-px h-full bg-gradient-to-b from-transparent via-white to-transparent"></div>
         <div className="absolute top-0 right-1/4 w-px h-full bg-gradient-to-b from-transparent via-white to-transparent"></div>
@@ -12,9 +10,7 @@ const IntroSection = () => {
         <div className="absolute w-96 h-96 border border-white/20 rounded-full top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2"></div>
       </div>
 
-      <div className="max-w-7xl mx-auto px-4 relative z-10">
-        
-        {/* EN-TÊTE */}
+      <div className="max-w-7xl mx-auto px-4 relative z-10"> 
         <div className="text-center mb-16">
           <span className="text-emerald-400 font-bold tracking-widest uppercase text-sm mb-2 block">
             Pourquoi choisir Kooora ?
@@ -25,12 +21,8 @@ const IntroSection = () => {
           <p className="text-slate-400 max-w-2xl mx-auto text-lg">
             Nous ne louons pas seulement des terrains. Nous offrons les conditions de jeu des plus grands stades européens.
           </p>
-        </div>
-
-        {/* --- GRID BENTO (Le cœur du design) --- */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-          
-          {/* CARTE 1: GRANDE IMAGE (Focus Qualité) */}
+        </div> 
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-6"> 
           <div className="md:col-span-2 relative group overflow-hidden rounded-3xl bg-slate-900 border border-slate-800 min-h-[300px]">
             <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-transparent z-10"></div>
             <img 
@@ -46,9 +38,7 @@ const IntroSection = () => {
               <h3 className="text-2xl font-bold text-white mb-2">Pelouse Synthétique Dernière Génération</h3>
               <p className="text-slate-300 text-sm">Amorti parfait, rebond réaliste et adhérence optimale pour prévenir les blessures.</p>
             </div>
-          </div>
-
-          {/* CARTE 2: STATISTIQUES (Style Dashboard) */}
+          </div> 
           <div className="md:col-span-1 bg-slate-900 border border-slate-800 rounded-3xl p-8 flex flex-col justify-center relative overflow-hidden group hover:border-emerald-500/50 transition-colors">
             <div className="absolute top-0 right-0 w-32 h-32 bg-emerald-500/10 rounded-full blur-3xl -mr-10 -mt-10"></div>
             
@@ -68,9 +58,7 @@ const IntroSection = () => {
                 <div className="text-slate-400 text-sm uppercase tracking-wider">Avis Joueurs</div>
               </div>
             </div>
-          </div>
-
-          {/* CARTE 3: ÉCLAIRAGE (Image sombre) */}
+          </div> 
           <div className="md:col-span-1 bg-slate-900 border border-slate-800 rounded-3xl p-8 relative overflow-hidden group min-h-[250px]">
              <div className="absolute inset-0 bg-gradient-to-br from-slate-900 to-slate-800 z-0"></div>
              <div className="relative z-10">
@@ -79,14 +67,10 @@ const IntroSection = () => {
                 </div>
                 <h3 className="text-xl font-bold text-white mb-2">Éclairage LED Pro</h3>
                 <p className="text-slate-400 text-sm">Visibilité parfaite pour vos matchs nocturnes, sans éblouissement.</p>
-             </div>
-             {/* Effet Spotlight au survol */}
+             </div> 
              <div className="absolute top-0 right-0 w-full h-full bg-gradient-to-bl from-yellow-400/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
-          </div>
-
-          {/* CARTE 4: CALL TO ACTION (Large) */}
-          <div className="md:col-span-2 bg-gradient-to-r from-emerald-900 to-slate-900 border border-emerald-900/50 rounded-3xl p-8 flex flex-col md:flex-row items-center justify-between relative overflow-hidden">
-             {/* Motif de fond filet */}
+          </div> 
+          <div className="md:col-span-2 bg-gradient-to-r from-emerald-900 to-slate-900 border border-emerald-900/50 rounded-3xl p-8 flex flex-col md:flex-row items-center justify-between relative overflow-hidden"> 
              <div className="absolute inset-0 opacity-5" style={{backgroundImage: 'radial-gradient(#fff 1px, transparent 1px)', backgroundSize: '10px 10px'}}></div>
              
              <div className="relative z-10 mb-6 md:mb-0">
